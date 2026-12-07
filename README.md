@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="어둠의 개발자가 되고 싶어서!" />
+  <img src="assets/developer-in-shadow.webp" width="100%" alt="The Developer In Shadow" />
   <br/><br/>
   <img src="assets/character.svg" width="100%" alt="두두의 상태창" />
   <br/><br/>

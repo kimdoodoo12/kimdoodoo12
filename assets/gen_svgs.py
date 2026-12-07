@@ -340,7 +340,7 @@ def character():
 
 
 
-for name, fn in [("header.svg", header), ("character.svg", character)]:
+for name, fn in [("character.svg", character)]:
     (OUT / name).write_text(fn(), encoding="utf-8")
     print("wrote", OUT / name)
 
